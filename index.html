@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complete kettlebell exercise reference — 60+ movements organized by muscle group with images, difficulty levels, and instant search.">
+  <meta property="og:title" content="Kettlebell Encyclopedia">
+  <meta property="og:description" content="60+ kettlebell exercises organized by muscle group with photos and difficulty levels.">
+  <meta property="og:type" content="website">
+  <title>Kettlebell Encyclopedia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ─── HERO ─────────────────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-kb" aria-hidden="true">KB</div>
+  <div class="hero-eyebrow">Complete Reference Guide</div>
+  <h1>KETTLE<span>BELL</span></h1>
+  <p class="hero-sub">
+    Every essential kettlebell movement, organized by muscle group.
+    From <strong>beginner swings</strong> to <strong>advanced flows</strong>
+    — your complete training encyclopedia.
+  </p>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">60+</div><div class="stat-label">Exercises</div></div>
+    <div class="stat"><div class="stat-num">8</div><div class="stat-label">Muscle Groups</div></div>
+    <div class="stat"><div class="stat-num">3</div><div class="stat-label">Skill Levels</div></div>
+  </div>
+</section>
+
+<!-- ─── SEARCH ────────────────────────────────────────────────────────────── -->
+<div class="search-wrap">
+  <input class="search-input" id="searchInput" type="search"
+         placeholder="Search exercises…" aria-label="Search exercises" autocomplete="off">
+  <div class="search-hint" id="searchHint" role="status" aria-live="polite">
+    Filter across all muscle groups
+  </div>
+</div>
+
+<!-- ─── NAV ───────────────────────────────────────────────────────────────── -->
+<nav class="nav-bar" aria-label="Muscle group tabs">
+  <div class="nav-inner" role="tablist">
+    <button class="nav-tab active" data-tab="all"       role="tab" aria-selected="true"><span class="ndot" style="background:#888" aria-hidden="true"></span>All</button>
+    <button class="nav-tab"        data-tab="chest"     role="tab"><span class="ndot" style="background:var(--chest)"     aria-hidden="true"></span>Chest</button>
+    <button class="nav-tab"        data-tab="back"      role="tab"><span class="ndot" style="background:var(--back)"      aria-hidden="true"></span>Back</button>
+    <button class="nav-tab"        data-tab="legs"      role="tab"><span class="ndot" style="background:var(--legs)"      aria-hidden="true"></span>Legs</button>
+    <button class="nav-tab"        data-tab="shoulders" role="tab"><span class="ndot" style="background:var(--shoulders)" aria-hidden="true"></span>Shoulders</button>
+    <button class="nav-tab"        data-tab="arms"      role="tab"><span class="ndot" style="background:var(--arms)"      aria-hidden="true"></span>Arms</button>
+    <button class="nav-tab"        data-tab="core"      role="tab"><span class="ndot" style="background:var(--core)"      aria-hidden="true"></span>Core</button>
+    <button class="nav-tab"        data-tab="full"      role="tab"><span class="ndot" style="background:var(--full)"      aria-hidden="true"></span>Full Body</button>
+    <button class="nav-tab"        data-tab="cardio"    role="tab"><span class="ndot" style="background:var(--cardio)"    aria-hidden="true"></span>Cardio</button>
+  </div>
+</nav>
+
+<!-- ─── MAIN ──────────────────────────────────────────────────────────────── -->
+<main class="main">
+
+  <!-- ALL -->
+  <div id="tab-all" class="section active" style="border-top:none;padding-top:3rem" role="tabpanel">
+    <div id="allContent"></div>
+  </div>
+
+  <!-- CHEST -->
+  <div id="tab-chest" class="section chest" role="tabpanel">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Pectorals · Anterior Deltoids · Triceps</div>
+        <div class="section-title">Chest</div>
+      </div>
+      <div class="section-count" aria-hidden="true">01</div>
+    </div>
+    <div class="grid" id="grid-chest"></div>
+  </div>
+
+  <!-- BACK -->
+  <div id="tab-back" class="section back" role="tabpanel">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Lats · Rhomboids · Traps · Erectors</div>
+        <div class="section-title">Back</div>
+      </div>
+      <div class="section-count" aria-hidden="true">02</div>
+    </div>
+    <div class="grid" id="grid-back"></div>
+  </div>
+
+  <!-- LEGS -->
+  <div id="tab-legs" class="section legs" role="tabpanel">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Quads · Hamstrings · Glutes · Calves</div>
+        <div class="section-title">Legs</div>
+      </div>
+      <div class="section-count" aria-hidden="true">03</div>
+    </div>
+    <div class="grid" id="grid-legs"></div>
+  </div>
+
+  <!-- SHOULDERS -->
+  <div id="tab-shoulders" class="section shoulders" role="tabpanel">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Deltoids · Rotator Cuff · Upper Traps</div>
+        <div class="section-title">Shoulders</div>
+      </div>
+      <div class="section-count" aria-hidden="true">04</div>
+    </div>
+    <div class="grid" id="grid-shoulders"></div>
+  </div>
+
+  <!-- ARMS -->
+  <div id="tab-arms" class="section arms" role="tabpanel">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Biceps · Triceps · Forearms · Grip</div>
+        <div class="section-title">Arms</div>
+      </div>
+      <div class="section-count" aria-hidden="true">05</div>
+    </div>
+    <div class="grid" id="grid-arms"></div>
+  </div>
+
+  <!-- CORE -->
+  <div id="tab-core" class="section core" role="tabpanel">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Abs · Obliques · Transverse · Spinal</div>
+        <div class="section-title">Core</div>
+      </div>
+      <div class="section-count" aria-hidden="true">06</div>
+    </div>
+    <div class="grid" id="grid-core"></div>
+  </div>
+
+  <!-- FULL BODY -->
+  <div id="tab-full" class="section full" role="tabpanel">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Total Body Compound Movements</div>
+        <div class="section-title">Full Body</div>
+      </div>
+      <div class="section-count" aria-hidden="true">07</div>
+    </div>
+    <div class="grid" id="grid-full"></div>
+  </div>
+
+  <!-- CARDIO -->
+  <div id="tab-cardio" class="section cardio" role="tabpanel">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Conditioning · Metabolic · Endurance</div>
+        <div class="section-title">Cardio</div>
+      </div>
+      <div class="section-count" aria-hidden="true">08</div>
+    </div>
+    <div class="grid" id="grid-cardio"></div>
+  </div>
+
+</main>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
